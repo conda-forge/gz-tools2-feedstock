@@ -5,7 +5,7 @@
 
 [workspace]
 name = "gz-tools2-feedstock"
-version = "2026.9.10"  # conda-smithy version used to generate this file
+version = "2026.10.21"  # conda-smithy version used to generate this file
 description = "Pixi configuration for conda-forge/gz-tools2-feedstock"
 authors = ["@conda-forge/gz-tools2"]
 channels = ["conda-forge"]
