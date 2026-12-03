@@ -35,7 +35,7 @@ outputs:
         - ${{ stdlib('c') }}
         - ninja
         - cmake
-        - pkg-config
+        - pkgconf
       host:
         - libgz-cmake
         - backward-cpp
